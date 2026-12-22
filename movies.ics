@@ -10,47 +10,47 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tmdb-1260649@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎬 Jumanji: Open World
-DESCRIPTION:Our heroes have escaped the ever-changing jungles of Jumanji before\, but this time\, the game comes home—as Jumanji breaks free of its console\, unleashing its chaos into our world.\n\nTMDB popularity 47 · https://www.themoviedb.org/movie/1260649
+DESCRIPTION:Our heroes have escaped the ever-changing jungles of Jumanji before\, but this time\, the game comes home—as Jumanji breaks free of its console\, unleashing its chaos into our world.\n\nTMDB popularity 55 · https://www.themoviedb.org/movie/1260649
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1300926@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎬 The Angry Birds Movie 3
-DESCRIPTION:Red faces his greatest challenge yet—surviving fatherhood… while saving the world.\n\nTMDB popularity 28 · https://www.themoviedb.org/movie/1300926
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1401586@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270311
-DTEND;VALUE=DATE:20270312
-SUMMARY:🎬 Sonic the Hedgehog 4
-DESCRIPTION:Just when life in Green Hills seems back to normal\, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning\; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends\, along wit\n\nTMDB popularity 23 · https://www.themoviedb.org/movie/1401586
+DESCRIPTION:Red faces his greatest challenge yet—surviving fatherhood… while saving the world.\n\nTMDB popularity 32 · https://www.themoviedb.org/movie/1300926
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1421903@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🎬 Werwulf
-DESCRIPTION:In medieval England\, a mute peasant leads a quiet life raising a family on their farm\, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party\, charged by the king to cull the land of wolves\, arrives and forces the man to join them\, he str\n\nTMDB popularity 24 · https://www.themoviedb.org/movie/1421903
+DESCRIPTION:In medieval England\, a mute peasant leads a quiet life raising a family on their farm\, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party\, charged by the king to cull the land of wolves\, arrives and forces the man to join them\, he str\n\nTMDB popularity 26 · https://www.themoviedb.org/movie/1421903
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1401586@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:🎬 Sonic the Hedgehog 4
+DESCRIPTION:Just when life in Green Hills seems back to normal\, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning\; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends\, along wit\n\nTMDB popularity 21 · https://www.themoviedb.org/movie/1401586
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1145110@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🎬 King
@@ -60,17 +60,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1600653@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🎬 The 12 Dates of Christmas
-DESCRIPTION:Christina Walker\, a successful shop owner who has devoted her energy to her career at the expense of her dating life\, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.\n\nTMDB popularity 18 · https://www.themoviedb.org/movie/1600653
+DESCRIPTION:Christina Walker\, a successful shop owner who has devoted her energy to her career at the expense of her dating life\, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.\n\nTMDB popularity 20 · https://www.themoviedb.org/movie/1600653
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1147572@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:🎬 Narnia: The Magician's Nephew
@@ -80,17 +80,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-911916@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:🎬 Spider-Man: Beyond the Spider-Verse
-DESCRIPTION:Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him\, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father\n\nTMDB popularity 17 · https://www.themoviedb.org/movie/911916
+DESCRIPTION:Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him\, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father\n\nTMDB popularity 16 · https://www.themoviedb.org/movie/911916
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1440769@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:🎬 The Beekeeper 2
@@ -100,17 +100,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1492198@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:🎬 Artificial
-DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it\, the firing of current CEO Sam Altman. This controversial decision\n\nTMDB popularity 13 · https://www.themoviedb.org/movie/1492198
+DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it\, the firing of current CEO Sam Altman. This controversial decision\n\nTMDB popularity 14 · https://www.themoviedb.org/movie/1492198
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1384758@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:🎬 Ice Age: Boiling Point
@@ -119,58 +119,58 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1214368@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:🎬 Golmaal 5
-DESCRIPTION:After 20 years of laughter\, chaos and unforgettable memories\, the iconic Golmaal gang returns with a brand-new adventure.\n\nTMDB popularity 10 · https://www.themoviedb.org/movie/1214368
+UID:tmdb-1372443@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🎬 Mr. Irrelevant
+DESCRIPTION:The last player selected in the 1983 NFL draft by the New York Giants\, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells\, his newfound love\, and his team\, proving that remarkable hope and perseverance can transcend even the greatest challe\n\nTMDB popularity 13 · https://www.themoviedb.org/movie/1372443
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1288438@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:🎬 Godzilla x Kong: Supernova
-DESCRIPTION:When crystalline meteors crash to Earth\, rookie Monarch employee Jesse discovers they are the first sign of a far more dangerous cosmic threat. Alliances both human and Titan are tested as she convinces her superiors\, including Titan veterinarian Trapper\, to join forces with Godz\n\nTMDB popularity 11 · https://www.themoviedb.org/movie/1288438
+DESCRIPTION:When crystalline meteors crash to Earth\, rookie Monarch employee Jesse discovers they are the first sign of a far more dangerous cosmic threat. Alliances both human and Titan are tested as she convinces her superiors\, including Titan veterinarian Trapper\, to join forces with Godz\n\nTMDB popularity 10 · https://www.themoviedb.org/movie/1288438
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1372443@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:🎬 Mr. Irrelevant
-DESCRIPTION:The last player selected in the 1983 NFL draft by the New York Giants\, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells\, his newfound love\, and his team\, proving that remarkable hope and perseverance can transcend even the greatest challe\n\nTMDB popularity 12 · https://www.themoviedb.org/movie/1372443
+UID:tmdb-1297467@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🎬 The Exorcist: Martyrs
+DESCRIPTION:Thirteen years ago\, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero\, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a churc\n\nTMDB popularity 10 · https://www.themoviedb.org/movie/1297467
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1214368@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🎬 Golmaal 5
+DESCRIPTION:After 20 years of laughter\, chaos and unforgettable memories\, the iconic Golmaal gang returns with a brand-new adventure.\n\nTMDB popularity 11 · https://www.themoviedb.org/movie/1214368
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1497464@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Gatto
-DESCRIPTION:After years of maneuvering the canal-ridden\, superstitious city of Venice\, Italy\, a scrappy black cat named Nero begins to question whether he’s lived the right lives. Indebted to Rocco\, a ruthless local feline mob boss\, Nero finds himself in a quandary and is forced to forge a t\n\nTMDB popularity 9 · https://www.themoviedb.org/movie/1497464
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1458319@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270520
-DTEND;VALUE=DATE:20270521
-SUMMARY:🎬 How to Train Your Dragon 2
-DESCRIPTION:Two years after Hiccup\, Toothless\, Astrid\, and their friends united Vikings and dragons\, harmony reigns on the island of Berk. Chief Stoick the Vast is now beginning to prepare Hiccup to lead\, even if Hiccup himself isn’t quite sure about that plan. He would much rather be travel\n\nTMDB popularity 8 · https://www.themoviedb.org/movie/1458319
+DESCRIPTION:After years of maneuvering the canal-ridden\, superstitious city of Venice\, Italy\, a scrappy black cat named Nero begins to question whether he’s lived the right lives. Indebted to Rocco\, a ruthless local feline mob boss\, Nero finds himself in a quandary and is forced to forge a t\n\nTMDB popularity 8 · https://www.themoviedb.org/movie/1497464
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1417668@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:🎬 Star Wars: Starfighter
@@ -179,18 +179,8 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-621304@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:🎬 Children of Blood and Bone
-DESCRIPTION:In the world of Orïsha\, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.\n\nTMDB popularity 8 · https://www.themoviedb.org/movie/621304
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:tmdb-1828176@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:🎬 Detective Conan: The Two Great Detectives
@@ -199,28 +189,38 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1297467@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
-SUMMARY:🎬 The Exorcist: Martyrs
-DESCRIPTION:Thirteen years ago\, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero\, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a churc\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1297467
+UID:tmdb-621304@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🎬 Children of Blood and Bone
+DESCRIPTION:In the world of Orïsha\, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.\n\nTMDB popularity 8 · https://www.themoviedb.org/movie/621304
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1727549@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🎬 Haunted Carnival
-DESCRIPTION:As the carnival turns into a death trap\, the guests must survive challenges while carnival freaks hunt every single one of them.\n\nTMDB popularity 8 · https://www.themoviedb.org/movie/1727549
+DESCRIPTION:As the carnival turns into a death trap\, the guests must survive challenges while carnival freaks hunt every single one of them.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1727549
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1458319@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:🎬 How to Train Your Dragon 2
+DESCRIPTION:Two years after Hiccup\, Toothless\, Astrid\, and their friends united Vikings and dragons\, harmony reigns on the island of Berk. Chief Stoick the Vast is now beginning to prepare Hiccup to lead\, even if Hiccup himself isn’t quite sure about that plan. He would much rather be travel\n\nTMDB popularity 8 · https://www.themoviedb.org/movie/1458319
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1306322@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:🎬 Spaceballs: The New One
@@ -230,7 +230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1517333@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎬 K-POP: The Debut
@@ -239,28 +239,18 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1573054@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
-SUMMARY:🎬 Play House
-DESCRIPTION:While renovating a dilapidated house to win back his ex\, a man discovers VHS tapes of an unaired children’s show that begins to invade his life and threaten his chance at reconciliation.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1573054
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1705955@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-SUMMARY:🎬 Папины дочки. Свадьбы не будет!
-DESCRIPTION:Big changes lie ahead for the Vasnetsov-Vasilyev family\, including the wedding of Sonya and Igor. However\, the couple’s plans are jeopardized when an influential figure opposes their union—someone prepared to go to any lengths to ensure the celebration never takes place. The fami\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1705955
+UID:tmdb-1718699@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:🎬 Not Alone
+DESCRIPTION:While preparing for a revolutionary space launch\, Joe\, an introverted rocket mechanic\, and Fran\, a brilliant astro-botanist\, spark an unexpected romance—only for three runaway aliens to crash-land in Joe’s home\, looking for a ride back to the stars.\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1718699
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1425859@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:🎬 Remain
@@ -269,48 +259,28 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb-1705955@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:🎬 Папины дочки. Свадьбы не будет!
+DESCRIPTION:Big changes lie ahead for the Vasnetsov-Vasilyev family\, including the wedding of Sonya and Igor. However\, the couple’s plans are jeopardized when an influential figure opposes their union—someone prepared to go to any lengths to ensure the celebration never takes place. The fami\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1705955
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb-1652778@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:🎬 Operation Tral
-DESCRIPTION:\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1652778
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1520592@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:🎬 River
-DESCRIPTION:After the death of their father\, three siblings take a boat trip to spread their dad's ashes. However\, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers\, and must fight for their lives on a busted motorboat.\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1520592
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1177369@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270428
-DTEND;VALUE=DATE:20270429
-SUMMARY:🎬 The Legend of Zelda
-DESCRIPTION:A live-action adaptation of Nintendo's Legend of Zelda video game series.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1177369
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1268053@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:🎬 Winnie-the-Pooh: Blood and Honey - The Lost Years
-DESCRIPTION:Fifteen years after Pooh\, Tigger\, and Rabbit are captured and turned into attractions for the sinister Woozles Circus\, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother’s disappearance to the circus\, Momo and her best friend\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1268053
+DESCRIPTION:\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1652778
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1466230@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:🎬 Dante
@@ -319,28 +289,58 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1644213@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
-SUMMARY:🎬 Buried Secrets
-DESCRIPTION:\\When a girl goes missing on a treasure hunt\, her sister and a group of friends assemble to locate her and find the buried treasure. But what they end up discovering is a centuries old Demon with sinister plans of his own.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1644213
+UID:tmdb-1573054@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:🎬 Play House
+DESCRIPTION:While renovating a dilapidated house to win back his ex\, a man discovers VHS tapes of an unaired children’s show that begins to invade his life and threaten his chance at reconciliation.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1573054
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1718699@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270417
-SUMMARY:🎬 Not Alone
-DESCRIPTION:While preparing for a revolutionary space launch\, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home\, looking for a ride back to the stars.\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1718699
+UID:tmdb-1268053@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🎬 Winnie-the-Pooh: Blood and Honey - The Lost Years
+DESCRIPTION:Fifteen years after Pooh\, Tigger\, and Rabbit are captured and turned into attractions for the sinister Woozles Circus\, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother’s disappearance to the circus\, Momo and her best friend\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1268053
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1735284@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🎬 Lion Queen
+DESCRIPTION:After her father's passing\, Xin inherits his struggling lion dance company. Blending her contemporary eye for design with the fierce spirit of heritage\, Xin reimagines what a lion dance troupe can be – proving that true strength and leadership are not dictated only by traditional\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1735284
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1177369@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:🎬 The Legend of Zelda
+DESCRIPTION:A live-action adaptation of Nintendo's Legend of Zelda video game series.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1177369
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1520592@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎬 River
+DESCRIPTION:After the death of their father\, three siblings take a boat trip to spread their dad's ashes. However\, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers\, and must fight for their lives on a busted motorboat.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1520592
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1649659@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:🎬 When The Snow Falls
@@ -350,37 +350,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1695893@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:🎬 Mobile Suit Gundam SEED FREEDOM ZERO
-DESCRIPTION:After the collapse of the Destiny Plan proposed by Dullindal\, Cagalli has been working to bring about a peaceful new order by establishing a global peace monitoring agency called COMPS (pronounced "Compass"). In C.E.74\, the great war is over but Shinn has yet to decide what cours\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1695893
+DESCRIPTION:After the collapse of the Destiny Plan proposed by Dullindal\, Cagalli has been working to bring about a peaceful new order by establishing a global peace monitoring agency called COMPS (pronounced "Compass"). In C.E.74\, the great war is over but Shinn has yet to decide what cours\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1695893
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1824966@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🎬 Disney Parks Magical Christmas Day Parade 2026
-DESCRIPTION:Get ready to celebrate the warmth and magic of the holidays with a tradition that has been decking the halls since 1983: Disney Parks Magical Christmas Day Parade! Year after year\, families mine) tune in for the spectacular performances\, beloved Disney characters\, incredible stor\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1824966
+DESCRIPTION:Get ready to celebrate the warmth and magic of the holidays with a tradition that has been decking the halls since 1983: Disney Parks Magical Christmas Day Parade! Year after year\, families mine) tune in for the spectacular performances\, beloved Disney characters\, incredible stor\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1824966
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1634124@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🎬 Nutmeg & Mistletoe
+DESCRIPTION:Follows Alma\, a young girl who writes to Santa asking for help after her town loses Christmas spirit. Two misfit elves are sent undercover as humans to help restore the town's holiday joy.\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1634124
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1805774@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:🎬 Hold On\, Pain Ends
-DESCRIPTION:Ben Mayforth redefines adaptive climbing in his intense pursuit of 5.13.\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1805774
+DESCRIPTION:Ben Mayforth redefines adaptive climbing in his intense pursuit of 5.13.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1805774
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1577659@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:🎬 Связаны чудом
+DESCRIPTION:One day\, a simple boy named Ivan saves a drowning prince. But instead of gratitude\, he receives an order: change into the heir's wet clothes to dry in the sun. There\, he is met by the beautiful Marya\, the daughter of a neighboring king. Love blossoms between Ivan and Marya\, who b\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1577659
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1619903@release-cal.local
-DTSTAMP:20261221T101702Z
+DTSTAMP:20261222T101701Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:🎬 The Unicorn That Said No
@@ -389,22 +409,82 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1577659@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270527
-DTEND;VALUE=DATE:20270528
-SUMMARY:🎬 Связаны чудом
-DESCRIPTION:One day\, a simple boy named Ivan saves a drowning prince. But instead of gratitude\, he receives an order: change into the heir's wet clothes to dry in the sun. There\, he is met by the beautiful Marya\, the daughter of a neighboring king. Love blossoms between Ivan and Marya\, who b\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1577659
+UID:tmdb-701244@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎬 The Take
+DESCRIPTION:A bank guard\, a teller and a master thief play a deadly game of cons and double-crosses.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/701244
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1735284@release-cal.local
-DTSTAMP:20261221T101702Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:🎬 Lion Queen
-DESCRIPTION:After her father's passing\, Xin inherits his struggling lion dance company. Blending her contemporary eye for design with the fierce spirit of heritage\, Xin reimagines what a lion dance troupe can be – proving that true strength and leadership are not dictated only by traditional\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1735284
+UID:tmdb-1870103@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:🎬 Transfervindue
+DESCRIPTION:When the young DJ star Lea is diagnosed with incurable cancer\, she retreats to the utopian hospice Magnolia\, a sanctuary designed to relieve the dying of societal pressure and expectations from their loved ones. Seeking refuge from the pain of losing\, Lea shuts out her family and\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1870103
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1847695@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:🎬 全領域異常解決室　スセリビメノミコト
+DESCRIPTION:\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1847695
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1551110@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:🎬 Girls Band Cry THE MOVIE
+DESCRIPTION:Girls Band Cry is receiving a brand new movie.\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1551110
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-645708@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:🎬 Dragon
+DESCRIPTION:Set in 1967 around International Opium Trade by Afghan Trading Company and Golden Trading Company\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/645708
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1655553@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🎬 Snow Eight
+DESCRIPTION:Mark\, a 12-year-old sloppy teenager from a rich family\, is sent by his mother from Moscow to Kamchatka to live with his harsh father\, Kai\, after another scandalous offense. Far from his usual life\, the Internet and school friends\, the boy finds himself in the world of dog sled ra\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1655553
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1878357@release-cal.local
+DTSTAMP:20261222T101701Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🎬 "HUNTER×HUNTER" THE STAGE 4 - Part One
+DESCRIPTION:After clearing "Greed Island"—a game designed exclusively for Hunters—Gon and Killua finally uncover a lead regarding Gon’s father\, Ging.  Around the same time\, the remains of an unidentified creature are discovered in the sea south of Yorknew City. They are known as "Chimera Ant\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1878357
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1470039@release-cal.local
+DTSTAMP:20261222T101702Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:🎬 Cookery School Schwarz
+DESCRIPTION:Munich\, 1938: After his traditional Jewish restaurant was destroyed by the Nazis during Kristallnacht\, restaurateur Richard Schwarz and charismatic jack-of-all-trades Edgar Enders hatch a daring plan. They open a sophisticated Jewish cooking school.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1470039
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
