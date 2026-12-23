@@ -10,37 +10,47 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tmdb-1260649@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎬 Jumanji: Open World
-DESCRIPTION:Our heroes have escaped the ever-changing jungles of Jumanji before\, but this time\, the game comes home—as Jumanji breaks free of its console\, unleashing its chaos into our world.\n\nTMDB popularity 55 · https://www.themoviedb.org/movie/1260649
+DESCRIPTION:Our heroes have escaped the ever-changing jungles of Jumanji before\, but this time\, the game comes home—as Jumanji breaks free of its console\, unleashing its chaos into our world.\n\nTMDB popularity 68 · https://www.themoviedb.org/movie/1260649
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1300926@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎬 The Angry Birds Movie 3
-DESCRIPTION:Red faces his greatest challenge yet—surviving fatherhood… while saving the world.\n\nTMDB popularity 32 · https://www.themoviedb.org/movie/1300926
+DESCRIPTION:Red faces his greatest challenge yet—surviving fatherhood… while saving the world.\n\nTMDB popularity 36 · https://www.themoviedb.org/movie/1300926
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1177369@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:🎬 The Legend of Zelda
+DESCRIPTION:A live-action adaptation of Nintendo's Legend of Zelda video game series.\n\nTMDB popularity 34 · https://www.themoviedb.org/movie/1177369
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1421903@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🎬 Werwulf
-DESCRIPTION:In medieval England\, a mute peasant leads a quiet life raising a family on their farm\, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party\, charged by the king to cull the land of wolves\, arrives and forces the man to join them\, he str\n\nTMDB popularity 26 · https://www.themoviedb.org/movie/1421903
+DESCRIPTION:In medieval England\, a mute peasant leads a quiet life raising a family on their farm\, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party\, charged by the king to cull the land of wolves\, arrives and forces the man to join them\, he str\n\nTMDB popularity 30 · https://www.themoviedb.org/movie/1421903
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1401586@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:🎬 Sonic the Hedgehog 4
@@ -50,37 +60,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1145110@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🎬 King
-DESCRIPTION:Mentor and disciple embark on a perilous journey\, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.\n\nTMDB popularity 19 · https://www.themoviedb.org/movie/1145110
+DESCRIPTION:Mentor and disciple embark on a perilous journey\, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.\n\nTMDB popularity 20 · https://www.themoviedb.org/movie/1145110
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1600653@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🎬 The 12 Dates of Christmas
-DESCRIPTION:Christina Walker\, a successful shop owner who has devoted her energy to her career at the expense of her dating life\, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.\n\nTMDB popularity 20 · https://www.themoviedb.org/movie/1600653
+DESCRIPTION:Christina Walker\, a successful shop owner who has devoted her energy to her career at the expense of her dating life\, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.\n\nTMDB popularity 19 · https://www.themoviedb.org/movie/1600653
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1147572@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:🎬 Narnia: The Magician's Nephew
-DESCRIPTION:Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun\, where they wake a queen who exterminated its population and accidentally bring her back to London.\n\nTMDB popularity 18 · https://www.themoviedb.org/movie/1147572
+DESCRIPTION:Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun\, where they wake a queen who exterminated its population and accidentally bring her back to London.\n\nTMDB popularity 16 · https://www.themoviedb.org/movie/1147572
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-911916@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:🎬 Spider-Man: Beyond the Spider-Verse
@@ -90,37 +100,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1440769@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:🎬 The Beekeeper 2
-DESCRIPTION:Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government\, Clay must take on the very group that made him.\n\nTMDB popularity 15 · https://www.themoviedb.org/movie/1440769
+DESCRIPTION:Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government\, Clay must take on the very group that made him.\n\nTMDB popularity 16 · https://www.themoviedb.org/movie/1440769
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1492198@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:🎬 Artificial
-DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it\, the firing of current CEO Sam Altman. This controversial decision\n\nTMDB popularity 14 · https://www.themoviedb.org/movie/1492198
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1384758@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
-SUMMARY:🎬 Ice Age: Boiling Point
-DESCRIPTION:A dinosaur-and-lava-filled madcap adventure takes Manny\, Sid\, Diego\, Ellie\, Buck\, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.\n\nTMDB popularity 13 · https://www.themoviedb.org/movie/1384758
+DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it\, the firing of current CEO Sam Altman. This controversial decision\n\nTMDB popularity 15 · https://www.themoviedb.org/movie/1492198
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1372443@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🎬 Mr. Irrelevant
@@ -129,8 +129,28 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb-1384758@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:🎬 Ice Age: Boiling Point
+DESCRIPTION:A dinosaur-and-lava-filled madcap adventure takes Manny\, Sid\, Diego\, Ellie\, Buck\, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.\n\nTMDB popularity 14 · https://www.themoviedb.org/movie/1384758
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1214368@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🎬 Golmaal 5
+DESCRIPTION:After 20 years of laughter\, chaos and unforgettable memories\, the iconic Golmaal gang returns with a brand-new adventure.\n\nTMDB popularity 12 · https://www.themoviedb.org/movie/1214368
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb-1288438@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:🎬 Godzilla x Kong: Supernova
@@ -140,27 +160,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1297467@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 The Exorcist: Martyrs
-DESCRIPTION:Thirteen years ago\, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero\, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a churc\n\nTMDB popularity 10 · https://www.themoviedb.org/movie/1297467
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1214368@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:🎬 Golmaal 5
-DESCRIPTION:After 20 years of laughter\, chaos and unforgettable memories\, the iconic Golmaal gang returns with a brand-new adventure.\n\nTMDB popularity 11 · https://www.themoviedb.org/movie/1214368
+DESCRIPTION:Thirteen years ago\, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero\, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a churc\n\nTMDB popularity 13 · https://www.themoviedb.org/movie/1297467
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1497464@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Gatto
@@ -169,18 +179,28 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb-621304@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🎬 Children of Blood and Bone
+DESCRIPTION:In the world of Orïsha\, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.\n\nTMDB popularity 9 · https://www.themoviedb.org/movie/621304
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb-1417668@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:🎬 Star Wars: Starfighter
-DESCRIPTION:When cynical rogue Kade Auberon is confronted by his mysterious past\, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.\n\nTMDB popularity 8 · https://www.themoviedb.org/movie/1417668
+DESCRIPTION:When cynical rogue Kade Auberon is confronted by his mysterious past\, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.\n\nTMDB popularity 9 · https://www.themoviedb.org/movie/1417668
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1828176@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:🎬 Detective Conan: The Two Great Detectives
@@ -189,68 +209,28 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-621304@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:🎬 Children of Blood and Bone
-DESCRIPTION:In the world of Orïsha\, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.\n\nTMDB popularity 8 · https://www.themoviedb.org/movie/621304
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1727549@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:🎬 Haunted Carnival
-DESCRIPTION:As the carnival turns into a death trap\, the guests must survive challenges while carnival freaks hunt every single one of them.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1727549
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:tmdb-1458319@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:🎬 How to Train Your Dragon 2
-DESCRIPTION:Two years after Hiccup\, Toothless\, Astrid\, and their friends united Vikings and dragons\, harmony reigns on the island of Berk. Chief Stoick the Vast is now beginning to prepare Hiccup to lead\, even if Hiccup himself isn’t quite sure about that plan. He would much rather be travel\n\nTMDB popularity 8 · https://www.themoviedb.org/movie/1458319
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1306322@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270423
-DTEND;VALUE=DATE:20270424
-SUMMARY:🎬 Spaceballs: The New One
-DESCRIPTION:Forty years after the events of the first Spaceballs\, the galaxy is once again under threat. A threat so evil\, so unstoppable\, so completely lacking in any original ideas\, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding\, Queen Vespa on \n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1306322
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1517333@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:🎬 K-POP: The Debut
-DESCRIPTION:Lizzy Lee\, a young Korean-American woman\, has spent her life following the path her family chose for her\, but when she earns a spot in a globally televised competition to form the next K-pop girl group\, she travels to Seoul\, South Korea\, to pursue the dream she must still keep hi\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1517333
+DESCRIPTION:Two years after Hiccup\, Toothless\, Astrid\, and their friends united Vikings and dragons\, harmony reigns on the island of Berk. Chief Stoick the Vast is now beginning to prepare Hiccup to lead\, even if Hiccup himself isn’t quite sure about that plan. He would much rather be travel\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1458319
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1718699@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:🎬 Not Alone
-DESCRIPTION:While preparing for a revolutionary space launch\, Joe\, an introverted rocket mechanic\, and Fran\, a brilliant astro-botanist\, spark an unexpected romance—only for three runaway aliens to crash-land in Joe’s home\, looking for a ride back to the stars.\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1718699
+DESCRIPTION:While preparing for a revolutionary space launch\, Joe\, an introverted rocket mechanic\, and Fran\, a brilliant astro-botanist\, spark an unexpected romance—only for three runaway aliens to crash-land in Joe’s home\, looking for a ride back to the stars.\n\nTMDB popularity 8 · https://www.themoviedb.org/movie/1718699
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1425859@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:🎬 Remain
@@ -260,37 +240,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1705955@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:🎬 Папины дочки. Свадьбы не будет!
-DESCRIPTION:Big changes lie ahead for the Vasnetsov-Vasilyev family\, including the wedding of Sonya and Igor. However\, the couple’s plans are jeopardized when an influential figure opposes their union—someone prepared to go to any lengths to ensure the celebration never takes place. The fami\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1705955
+DESCRIPTION:Big changes lie ahead for the Vasnetsov-Vasilyev family\, including the wedding of Sonya and Igor. However\, the couple’s plans are jeopardized when an influential figure opposes their union—someone prepared to go to any lengths to ensure the celebration never takes place. The fami\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1705955
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1652778@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:🎬 Operation Tral
-DESCRIPTION:\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1652778
+UID:tmdb-1306322@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:🎬 Spaceballs: The New One
+DESCRIPTION:Forty years after the events of the first Spaceballs\, the galaxy is once again under threat. A threat so evil\, so unstoppable\, so completely lacking in any original ideas\, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding\, Queen Vespa on \n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1306322
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1466230@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:🎬 Dante
-DESCRIPTION:10 million euros go missing and the prime suspect is forced to flee and ends up in the city dump. In the search for the truth\, two heads clash – but what price friendship?\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1466230
+UID:tmdb-1517333@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 K-POP: The Debut
+DESCRIPTION:Lizzy Lee\, a young Korean-American woman\, has spent her life following the path her family chose for her\, but when she earns a spot in a globally televised competition to form the next K-pop girl group\, she travels to Seoul\, South Korea\, to pursue the dream she must still keep hi\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1517333
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1540936@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:🎬 Anything but Ghosts
+DESCRIPTION:When a group of fame-seeking wannabe "ghosthunters" find themselves in over their heads\, things spiral wildly and terrifyingly out of control.\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1540936
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1470039@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:🎬 Cookery School Schwarz
+DESCRIPTION:Munich\, 1938: After his traditional Jewish restaurant was destroyed by the Nazis during Kristallnacht\, restaurateur Richard Schwarz and charismatic jack-of-all-trades Edgar Enders hatch a daring plan. They open a sophisticated Jewish cooking school.\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1470039
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1573054@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:🎬 Play House
@@ -299,38 +299,48 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1268053@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:🎬 Winnie-the-Pooh: Blood and Honey - The Lost Years
-DESCRIPTION:Fifteen years after Pooh\, Tigger\, and Rabbit are captured and turned into attractions for the sinister Woozles Circus\, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother’s disappearance to the circus\, Momo and her best friend\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1268053
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:tmdb-1735284@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:🎬 Lion Queen
-DESCRIPTION:After her father's passing\, Xin inherits his struggling lion dance company. Blending her contemporary eye for design with the fierce spirit of heritage\, Xin reimagines what a lion dance troupe can be – proving that true strength and leadership are not dictated only by traditional\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1735284
+DESCRIPTION:After her father's passing\, Xin inherits his struggling lion dance company. Blending her contemporary eye for design with the fierce spirit of heritage\, Xin reimagines what a lion dance troupe can be – proving that true strength and leadership are not dictated only by traditional\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1735284
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1177369@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270428
-DTEND;VALUE=DATE:20270429
-SUMMARY:🎬 The Legend of Zelda
-DESCRIPTION:A live-action adaptation of Nintendo's Legend of Zelda video game series.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1177369
+UID:tmdb-1577659@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:🎬 Связаны чудом
+DESCRIPTION:One day\, a simple boy named Ivan saves a drowning prince. But instead of gratitude\, he receives an order: change into the heir's wet clothes to dry in the sun. There\, he is met by the beautiful Marya\, the daughter of a neighboring king. Love blossoms between Ivan and Marya\, who b\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1577659
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1649659@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🎬 When The Snow Falls
+DESCRIPTION:Young writer Sandra presents her debut novel in Paris. Among the guests\, she sees a mysterious stranger who reminds her of the secrets of her past. Seeking answers\, she flies to St. Petersburg and discovers a replica of herself\, living under a different name.\n\nTMDB popularity 7 · https://www.themoviedb.org/movie/1649659
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1805774@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎬 Hold On\, Pain Ends
+DESCRIPTION:Ben Mayforth redefines adaptive climbing in his intense pursuit of 5.13.\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1805774
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1520592@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:🎬 River
@@ -339,78 +349,28 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1649659@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:🎬 When The Snow Falls
-DESCRIPTION:Young writer Sandra presents her debut novel in Paris. Among the guests\, she sees a mysterious stranger who reminds her of the secrets of her past. Seeking answers\, she flies to St. Petersburg and discovers a replica of herself\, living under a different name.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1649659
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1695893@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:🎬 Mobile Suit Gundam SEED FREEDOM ZERO
-DESCRIPTION:After the collapse of the Destiny Plan proposed by Dullindal\, Cagalli has been working to bring about a peaceful new order by establishing a global peace monitoring agency called COMPS (pronounced "Compass"). In C.E.74\, the great war is over but Shinn has yet to decide what cours\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1695893
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1824966@release-cal.local
-DTSTAMP:20261222T101701Z
+UID:tmdb-1727549@release-cal.local
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:🎬 Disney Parks Magical Christmas Day Parade 2026
-DESCRIPTION:Get ready to celebrate the warmth and magic of the holidays with a tradition that has been decking the halls since 1983: Disney Parks Magical Christmas Day Parade! Year after year\, families mine) tune in for the spectacular performances\, beloved Disney characters\, incredible stor\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1824966
+SUMMARY:🎬 Haunted Carnival
+DESCRIPTION:As the carnival turns into a death trap\, the guests must survive challenges while carnival freaks hunt every single one of them.\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1727549
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-1634124@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:🎬 Nutmeg & Mistletoe
-DESCRIPTION:Follows Alma\, a young girl who writes to Santa asking for help after her town loses Christmas spirit. Two misfit elves are sent undercover as humans to help restore the town's holiday joy.\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1634124
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1805774@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:🎬 Hold On\, Pain Ends
-DESCRIPTION:Ben Mayforth redefines adaptive climbing in his intense pursuit of 5.13.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1805774
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1577659@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270527
-DTEND;VALUE=DATE:20270528
-SUMMARY:🎬 Связаны чудом
-DESCRIPTION:One day\, a simple boy named Ivan saves a drowning prince. But instead of gratitude\, he receives an order: change into the heir's wet clothes to dry in the sun. There\, he is met by the beautiful Marya\, the daughter of a neighboring king. Love blossoms between Ivan and Marya\, who b\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1577659
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1619903@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:🎬 The Unicorn That Said No
-DESCRIPTION:In the Forest of Hearts\, a little\, sweepity\, swoopity\, swappity\, sweet unicorn is born. But even though everyone is very lilacly-loving to it and constantly feeds it with sweet lucky clover\, the little critter does not behave unicorn-like at all. It just keeps saying no\, so soon \n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1619903
+UID:tmdb-1268053@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🎬 Winnie-the-Pooh: Blood and Honey - The Lost Years
+DESCRIPTION:Fifteen years after Pooh\, Tigger\, and Rabbit are captured and turned into attractions for the sinister Woozles Circus\, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother’s disappearance to the circus\, Momo and her best friend\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1268053
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-701244@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:🎬 The Take
@@ -419,18 +379,88 @@ CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb-1466230@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:🎬 Dante
+DESCRIPTION:10 million euros go missing and the prime suspect is forced to flee and ends up in the city dump. In the search for the truth\, two heads clash – but what price friendship?\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1466230
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1634124@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🎬 Nutmeg & Mistletoe
+DESCRIPTION:Follows Alma\, a young girl who writes to Santa asking for help after her town loses Christmas spirit. Two misfit elves are sent undercover as humans to help restore the town's holiday joy.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1634124
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-645708@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:🎬 Dragon
+DESCRIPTION:Set in 1967 around International Opium Trade by Afghan Trading Company and Golden Trading Company\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/645708
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1655553@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🎬 Snow Eight
+DESCRIPTION:Mark\, a 12-year-old sloppy teenager from a rich family\, is sent by his mother from Moscow to Kamchatka to live with his harsh father\, Kai\, after another scandalous offense. Far from his usual life\, the Internet and school friends\, the boy finds himself in the world of dog sled ra\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1655553
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1619903@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🎬 The Unicorn That Said No
+DESCRIPTION:In the Forest of Hearts\, a little\, sweepity\, swoopity\, swappity\, sweet unicorn is born. But even though everyone is very lilacly-loving to it and constantly feeds it with sweet lucky clover\, the little critter does not behave unicorn-like at all. It just keeps saying no\, so soon \n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1619903
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1878357@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🎬 "HUNTER×HUNTER" THE STAGE 4 - Part One
+DESCRIPTION:After clearing "Greed Island"—a game designed exclusively for Hunters—Gon and Killua finally uncover a lead regarding Gon’s father\, Ging.  Around the same time\, the remains of an unidentified creature are discovered in the sea south of Yorknew City. They are known as "Chimera Ant\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1878357
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb-1695893@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎬 Mobile Suit Gundam SEED FREEDOM ZERO
+DESCRIPTION:After the collapse of the Destiny Plan proposed by Dullindal\, Cagalli has been working to bring about a peaceful new order by establishing a global peace monitoring agency called COMPS (pronounced "Compass"). In C.E.74\, the great war is over but Shinn has yet to decide what cours\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1695893
+CATEGORIES:MOVIE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb-1870103@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:🎬 Transfervindue
-DESCRIPTION:When the young DJ star Lea is diagnosed with incurable cancer\, she retreats to the utopian hospice Magnolia\, a sanctuary designed to relieve the dying of societal pressure and expectations from their loved ones. Seeking refuge from the pain of losing\, Lea shuts out her family and\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1870103
+DESCRIPTION:When the young DJ star Lea is diagnosed with incurable cancer\, she retreats to the utopian hospice Magnolia\, a sanctuary designed to relieve the dying of societal pressure and expectations from their loved ones. Seeking refuge from the pain of losing\, Lea shuts out her family and\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1870103
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1847695@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:🎬 全領域異常解決室　スセリビメノミコト
@@ -440,57 +470,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb-1551110@release-cal.local
-DTSTAMP:20261222T101701Z
+DTSTAMP:20261223T101701Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:🎬 Girls Band Cry THE MOVIE
-DESCRIPTION:Girls Band Cry is receiving a brand new movie.\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1551110
+DESCRIPTION:Girls Band Cry is receiving a brand new movie.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1551110
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb-645708@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270610
-DTEND;VALUE=DATE:20270611
-SUMMARY:🎬 Dragon
-DESCRIPTION:Set in 1967 around International Opium Trade by Afghan Trading Company and Golden Trading Company\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/645708
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1655553@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:🎬 Snow Eight
-DESCRIPTION:Mark\, a 12-year-old sloppy teenager from a rich family\, is sent by his mother from Moscow to Kamchatka to live with his harsh father\, Kai\, after another scandalous offense. Far from his usual life\, the Internet and school friends\, the boy finds himself in the world of dog sled ra\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1655553
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1878357@release-cal.local
-DTSTAMP:20261222T101701Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:🎬 "HUNTER×HUNTER" THE STAGE 4 - Part One
-DESCRIPTION:After clearing "Greed Island"—a game designed exclusively for Hunters—Gon and Killua finally uncover a lead regarding Gon’s father\, Ging.  Around the same time\, the remains of an unidentified creature are discovered in the sea south of Yorknew City. They are known as "Chimera Ant\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1878357
-CATEGORIES:MOVIE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb-1470039@release-cal.local
-DTSTAMP:20261222T101702Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:🎬 Cookery School Schwarz
-DESCRIPTION:Munich\, 1938: After his traditional Jewish restaurant was destroyed by the Nazis during Kristallnacht\, restaurateur Richard Schwarz and charismatic jack-of-all-trades Edgar Enders hatch a daring plan. They open a sophisticated Jewish cooking school.\n\nTMDB popularity 6 · https://www.themoviedb.org/movie/1470039
+UID:tmdb-1523135@release-cal.local
+DTSTAMP:20261223T101701Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:🎬 The Chaperones
+DESCRIPTION:Two wildly unqualified chaperones are tasked with escorting a troubled teen across the country over the holidays.\n\nTMDB popularity 5 · https://www.themoviedb.org/movie/1523135
 CATEGORIES:MOVIE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-78625-s2@release-cal.local
-DTSTAMP:20261222T101706Z
+DTSTAMP:20261223T101704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:📺 Disney Twisted-Wonderland: The Animation — S2 premiere
@@ -500,7 +500,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-41632-s6@release-cal.local
-DTSTAMP:20261222T101708Z
+DTSTAMP:20261223T101705Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:📺 Emily in Paris — S6 premiere
@@ -510,7 +510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-68803-s1@release-cal.local
-DTSTAMP:20261222T101709Z
+DTSTAMP:20261223T101707Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:📺 Harry Potter — S1 premiere
@@ -520,7 +520,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-65860-s2@release-cal.local
-DTSTAMP:20261222T101712Z
+DTSTAMP:20261223T101710Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:📺 Åremorden — S2 premiere
@@ -530,7 +530,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-85351-s2@release-cal.local
-DTSTAMP:20261222T101714Z
+DTSTAMP:20261223T101712Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:📺 One Night in Idaho: The College Murders — S2 premiere
@@ -540,7 +540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-3524-s41@release-cal.local
-DTSTAMP:20261222T101716Z
+DTSTAMP:20261223T101713Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:📺 American Masters — S41 premiere
@@ -550,7 +550,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-96460-s1@release-cal.local
-DTSTAMP:20261222T101716Z
+DTSTAMP:20261223T101713Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:📺 Quitters — S1 premiere
@@ -560,7 +560,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-91281-s1@release-cal.local
-DTSTAMP:20261222T101719Z
+DTSTAMP:20261223T101717Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:📺 The Day — S1 premiere
@@ -570,7 +570,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-75360-s1@release-cal.local
-DTSTAMP:20261222T101721Z
+DTSTAMP:20261223T101718Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:📺 The Twin — S1 premiere
@@ -580,7 +580,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-86556-s2@release-cal.local
-DTSTAMP:20261222T101721Z
+DTSTAMP:20261223T101718Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:📺 Animal — S2 premiere
@@ -590,7 +590,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-90324-s1@release-cal.local
-DTSTAMP:20261222T101722Z
+DTSTAMP:20261223T101720Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:📺 The Rockford Files — S1 premiere
@@ -599,8 +599,18 @@ CATEGORIES:TV
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tvmaze-75144-s1@release-cal.local
+DTSTAMP:20261223T101721Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:📺 Baywatch — S1 premiere
+DESCRIPTION:series premiere · FOX · Scripted\n<p>Daring ocean rescues\, pristine beaches\, and iconic red bathing suits are back\, along with a whole new generation of <b>Baywatch</b> lifeguards\, who navigate complicated\, messy personal lives in this action-packed reboot that demonstrates there's the family you're born into and\n\nhttps://www.tvmaze.com/shows/75144
+CATEGORIES:TV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tvmaze-2091-s14@release-cal.local
-DTSTAMP:20261222T101724Z
+DTSTAMP:20261223T101721Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:📺 When Calls the Heart — S14 premiere
@@ -610,7 +620,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-4189-s2027@release-cal.local
-DTSTAMP:20261222T101725Z
+DTSTAMP:20261223T101723Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:📺 General Hospital — S2027 premiere
@@ -620,7 +630,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-61740-s5@release-cal.local
-DTSTAMP:20261222T101726Z
+DTSTAMP:20261223T101724Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:📺 Will Trent — S5 premiere
@@ -630,7 +640,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-44682-s10@release-cal.local
-DTSTAMP:20261222T101726Z
+DTSTAMP:20261223T101724Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:📺 Court Cam — S10 premiere
@@ -640,7 +650,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-96583-s1@release-cal.local
-DTSTAMP:20261222T101726Z
+DTSTAMP:20261223T101724Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:📺 Ringleader: Vince McMahon and the Dark World of Wrestling — S1 premiere
@@ -650,7 +660,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-68752-s3@release-cal.local
-DTSTAMP:20261222T101726Z
+DTSTAMP:20261223T101724Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:📺 High Potential — S3 premiere
@@ -660,7 +670,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-95441-s1@release-cal.local
-DTSTAMP:20261222T101726Z
+DTSTAMP:20261223T101724Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:📺 Surviving a Scandal — S1 premiere
@@ -670,7 +680,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-75183-s3@release-cal.local
-DTSTAMP:20261222T101728Z
+DTSTAMP:20261223T101725Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:📺 Shifting Gears — S3 premiere
@@ -680,7 +690,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-32938-s9@release-cal.local
-DTSTAMP:20261222T101728Z
+DTSTAMP:20261223T101725Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:📺 The Rookie — S9 premiere
@@ -689,18 +699,18 @@ CATEGORIES:TV
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tvmaze-75144-s1@release-cal.local
-DTSTAMP:20261222T101728Z
+UID:tvmaze-15397-s8@release-cal.local
+DTSTAMP:20261223T101725Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:📺 Baywatch — S1 premiere
-DESCRIPTION:series premiere · FOX · Scripted\n<p>Daring ocean rescues\, pristine beaches\, and iconic red bathing suits are back\, along with a whole new generation of <b>Baywatch</b> lifeguards\, who navigate complicated\, messy personal lives in this action-packed reboot that demonstrates there's the family you're born into and\n\nhttps://www.tvmaze.com/shows/75144
+SUMMARY:📺 My Strange Addiction — S8 premiere
+DESCRIPTION:season 8 premiere · TLC · Documentary\n<p>Some people turn to chocolate when stressed\, others will indulge with a little retail therapy and maybe schedule a massage\, but the individuals featured on My Strange Addiction resort to extreme and unusual things in an effort to emotionally regulate themselves. Some of the st\n\nhttps://www.tvmaze.com/shows/15397
 CATEGORIES:TV
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-85731-s1@release-cal.local
-DTSTAMP:20261222T101728Z
+DTSTAMP:20261223T101725Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:📺 The Rookie North — S1 premiere
@@ -710,7 +720,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-84521-s1@release-cal.local
-DTSTAMP:20261222T101728Z
+DTSTAMP:20261223T101725Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:📺 The Wanted Man — S1 premiere
@@ -720,7 +730,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-88361-s1@release-cal.local
-DTSTAMP:20261222T101728Z
+DTSTAMP:20261223T101725Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:📺 Portraits of Delusion — S1 premiere
@@ -730,7 +740,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-94617-s1@release-cal.local
-DTSTAMP:20261222T101728Z
+DTSTAMP:20261223T101725Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:📺 Bride of the Barrier Master — S1 premiere
@@ -740,7 +750,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-96445-s1@release-cal.local
-DTSTAMP:20261222T101728Z
+DTSTAMP:20261223T101725Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:📺 The Body at the Mansion — S1 premiere
@@ -750,7 +760,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-96453-s1@release-cal.local
-DTSTAMP:20261222T101729Z
+DTSTAMP:20261223T101727Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:📺 Strange Fortunes with Kevin Bacon — S1 premiere
@@ -760,7 +770,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-75632-s3@release-cal.local
-DTSTAMP:20261222T101729Z
+DTSTAMP:20261223T101727Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:📺 The Pitt — S3 premiere
@@ -770,7 +780,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-89705-s1@release-cal.local
-DTSTAMP:20261222T101729Z
+DTSTAMP:20261223T101727Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:📺 Poser — S1 premiere
@@ -780,7 +790,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-86669-s1@release-cal.local
-DTSTAMP:20261222T101731Z
+DTSTAMP:20261223T101730Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:📺 Sekiro: No Defeat — S1 premiere
@@ -790,7 +800,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-91635-s1@release-cal.local
-DTSTAMP:20261222T101731Z
+DTSTAMP:20261223T101730Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:📺 Dad's House — S1 premiere
@@ -800,7 +810,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-92957-s1@release-cal.local
-DTSTAMP:20261222T101731Z
+DTSTAMP:20261223T101730Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:📺 The Guy She Was Interested in Wasn't a Guy at All — S1 premiere
@@ -810,7 +820,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-95427-s1@release-cal.local
-DTSTAMP:20261222T101731Z
+DTSTAMP:20261223T101730Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:📺 Kaleb Off The Farm — S1 premiere
@@ -820,7 +830,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-3211-s13@release-cal.local
-DTSTAMP:20261222T101736Z
+DTSTAMP:20261223T101735Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:📺 Finding Your Roots with Henry Louis Gates Jr. — S13 premiere
@@ -830,7 +840,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-96438-s1@release-cal.local
-DTSTAMP:20261222T101737Z
+DTSTAMP:20261223T101736Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:📺 Transparent Earth — S1 premiere
@@ -840,7 +850,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-58952-s2@release-cal.local
-DTSTAMP:20261222T101737Z
+DTSTAMP:20261223T101736Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:📺 Your Friendly Neighborhood Spider-Man — S2 premiere
@@ -850,7 +860,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-73877-s1@release-cal.local
-DTSTAMP:20261222T101737Z
+DTSTAMP:20261223T101736Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:📺 Criminal — S1 premiere
@@ -860,7 +870,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-53277-s2@release-cal.local
-DTSTAMP:20261222T101739Z
+DTSTAMP:20261223T101738Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:📺 3 Body Problem — S2 premiere
@@ -870,7 +880,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-87064-s1@release-cal.local
-DTSTAMP:20261222T101739Z
+DTSTAMP:20261223T101738Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:📺 Grown Ups — S1 premiere
@@ -880,7 +890,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-45840-s5@release-cal.local
-DTSTAMP:20261222T101740Z
+DTSTAMP:20261223T101739Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:📺 Mayor of Kingstown — S5 premiere
@@ -890,7 +900,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-80086-s2@release-cal.local
-DTSTAMP:20261222T101744Z
+DTSTAMP:20261223T101743Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:📺 Irish Blood — S2 premiere
@@ -900,7 +910,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-51112-s2@release-cal.local
-DTSTAMP:20261222T101745Z
+DTSTAMP:20261223T101744Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:📺 Blue Eye Samurai — S2 premiere
@@ -910,7 +920,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-80191-s2@release-cal.local
-DTSTAMP:20261222T101745Z
+DTSTAMP:20261223T101744Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:📺 Lynley — S2 premiere
@@ -920,7 +930,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-3321-s54@release-cal.local
-DTSTAMP:20261222T101747Z
+DTSTAMP:20261223T101745Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:📺 NOVA — S54 premiere
@@ -930,7 +940,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-52343-s2@release-cal.local
-DTSTAMP:20261222T101747Z
+DTSTAMP:20261223T101745Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:📺 Ahsoka — S2 premiere
@@ -940,7 +950,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-56678-s6@release-cal.local
-DTSTAMP:20261222T101747Z
+DTSTAMP:20261223T101745Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:📺 The Ms. Pat Show — S6 premiere
@@ -950,7 +960,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-83084-s1@release-cal.local
-DTSTAMP:20261222T101747Z
+DTSTAMP:20261223T101745Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:📺 Bloodaxe — S1 premiere
@@ -960,7 +970,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-46573-s6@release-cal.local
-DTSTAMP:20261222T101748Z
+DTSTAMP:20261223T101747Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:📺 Ghosts — S6 premiere
@@ -970,7 +980,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-66872-s3@release-cal.local
-DTSTAMP:20261222T101748Z
+DTSTAMP:20261223T101747Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:📺 Matlock — S3 premiere
@@ -980,7 +990,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-47549-s4@release-cal.local
-DTSTAMP:20261222T101748Z
+DTSTAMP:20261223T101747Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:📺 Ginny & Georgia — S4 premiere
@@ -990,7 +1000,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-75029-s1@release-cal.local
-DTSTAMP:20261222T101750Z
+DTSTAMP:20261223T101748Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:📺 Neuromancer — S1 premiere
@@ -1000,7 +1010,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-86879-s2027@release-cal.local
-DTSTAMP:20261222T101750Z
+DTSTAMP:20261223T101748Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:📺 Knights of Guinevere — S2027 premiere
@@ -1010,7 +1020,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-94213-s1@release-cal.local
-DTSTAMP:20261222T101750Z
+DTSTAMP:20261223T101748Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:📺 Los secretos de la cortesana — S1 premiere
@@ -1020,7 +1030,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-69327-s2@release-cal.local
-DTSTAMP:20261222T101752Z
+DTSTAMP:20261223T101751Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:📺 Common Side Effects — S2 premiere
@@ -1030,7 +1040,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-60547-s4@release-cal.local
-DTSTAMP:20261222T101754Z
+DTSTAMP:20261223T101753Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:📺 NCIS: Sydney — S4 premiere
@@ -1040,7 +1050,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-95583-s1@release-cal.local
-DTSTAMP:20261222T101756Z
+DTSTAMP:20261223T101755Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:📺 She's Fine — S1 premiere
@@ -1050,7 +1060,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-89153-s2@release-cal.local
-DTSTAMP:20261222T101757Z
+DTSTAMP:20261223T101756Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:📺 Free Bert — S2 premiere
@@ -1060,7 +1070,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-73442-s3@release-cal.local
-DTSTAMP:20261222T101803Z
+DTSTAMP:20261223T101801Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:📺 Murder in a Small Town — S3 premiere
@@ -1070,7 +1080,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-84601-s2@release-cal.local
-DTSTAMP:20261222T101803Z
+DTSTAMP:20261223T101801Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:📺 Memory of a Killer — S2 premiere
@@ -1080,7 +1090,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-51222-s15@release-cal.local
-DTSTAMP:20261222T101803Z
+DTSTAMP:20261223T101801Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:📺 Gabby's Dollhouse — S15 premiere
@@ -1090,7 +1100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-73510-s1@release-cal.local
-DTSTAMP:20261222T101806Z
+DTSTAMP:20261223T101804Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:📺 The One Piece — S1 premiere
@@ -1100,7 +1110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-86738-s2@release-cal.local
-DTSTAMP:20261222T101810Z
+DTSTAMP:20261223T101808Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:📺 I Love LA — S2 premiere
@@ -1110,7 +1120,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-91482-s1@release-cal.local
-DTSTAMP:20261222T101810Z
+DTSTAMP:20261223T101808Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:📺 Embassy — S1 premiere
@@ -1120,7 +1130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-91688-s1@release-cal.local
-DTSTAMP:20261222T101811Z
+DTSTAMP:20261223T101809Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:📺 Sunset P.I. — S1 premiere
@@ -1130,7 +1140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-90163-s1@release-cal.local
-DTSTAMP:20261222T101812Z
+DTSTAMP:20261223T101810Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:📺 The Interrogator — S1 premiere
@@ -1140,7 +1150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-84250-s1@release-cal.local
-DTSTAMP:20261222T101813Z
+DTSTAMP:20261223T101812Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:📺 Prodigies — S1 premiere
@@ -1150,7 +1160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-91117-s1@release-cal.local
-DTSTAMP:20261222T101813Z
+DTSTAMP:20261223T101812Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:📺 Barbershop — S1 premiere
@@ -1160,7 +1170,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-52910-s5@release-cal.local
-DTSTAMP:20261222T101815Z
+DTSTAMP:20261223T101813Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:📺 The Lincoln Lawyer — S5 premiere
@@ -1170,7 +1180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-78030-s1@release-cal.local
-DTSTAMP:20261222T101816Z
+DTSTAMP:20261223T101814Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:📺 Einstein — S1 premiere
@@ -1180,7 +1190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-96495-s1@release-cal.local
-DTSTAMP:20261222T101816Z
+DTSTAMP:20261223T101814Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:📺 En el círculo del asesino — S1 premiere
@@ -1190,7 +1200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-37196-s5@release-cal.local
-DTSTAMP:20261222T101822Z
+DTSTAMP:20261223T101820Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:📺 Invincible — S5 premiere
@@ -1200,7 +1210,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-74993-s2@release-cal.local
-DTSTAMP:20261222T101822Z
+DTSTAMP:20261223T101820Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:📺 Overcompensating — S2 premiere
@@ -1210,7 +1220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-93580-s1@release-cal.local
-DTSTAMP:20261222T101822Z
+DTSTAMP:20261223T101820Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:📺 Oswald — S1 premiere
@@ -1220,7 +1230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-84272-s1@release-cal.local
-DTSTAMP:20261222T101823Z
+DTSTAMP:20261223T101821Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:📺 The Age of Innocence — S1 premiere
@@ -1230,7 +1240,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-60310-s2@release-cal.local
-DTSTAMP:20261222T101824Z
+DTSTAMP:20261223T101822Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:📺 Presumed Innocent — S2 premiere
@@ -1239,8 +1249,18 @@ CATEGORIES:TV
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tvmaze-84-s25@release-cal.local
+DTSTAMP:20261223T101824Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:📺 Family Guy — S25 premiere
+DESCRIPTION:season 25 premiere · FOX · Animation\n<p><b>Family Guy</b> follows Peter Griffin the endearingly ignorant dad\, and his hilariously offbeat family of middle-class New Englanders in Quahog\, RI. Lois is Peter's wife\, a stay-at-home mom with no patience for her family's antics. Then there are their kids: 18-year-old Meg \n\nhttps://www.tvmaze.com/shows/84
+CATEGORIES:TV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tvmaze-64501-s4@release-cal.local
-DTSTAMP:20261222T101826Z
+DTSTAMP:20261223T101824Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:📺 The Walking Dead: Daryl Dixon — S4 premiere
@@ -1250,7 +1270,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-107-s17@release-cal.local
-DTSTAMP:20261222T101826Z
+DTSTAMP:20261223T101824Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:📺 Bob's Burgers — S17 premiere
@@ -1260,7 +1280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-215-s22@release-cal.local
-DTSTAMP:20261222T101826Z
+DTSTAMP:20261223T101824Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:📺 American Dad! — S22 premiere
@@ -1270,7 +1290,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-53063-s2@release-cal.local
-DTSTAMP:20261222T101826Z
+DTSTAMP:20261223T101824Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:📺 A Knight of the Seven Kingdoms — S2 premiere
@@ -1280,7 +1300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-78014-s2@release-cal.local
-DTSTAMP:20261222T101830Z
+DTSTAMP:20261223T101828Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:📺 KRANK Berlin — S2 premiere
@@ -1290,7 +1310,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-83270-s2@release-cal.local
-DTSTAMP:20261222T101830Z
+DTSTAMP:20261223T101828Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:📺 Ballard — S2 premiere
@@ -1299,8 +1319,18 @@ CATEGORIES:TV
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tvmaze-90015-s1@release-cal.local
+DTSTAMP:20261223T101829Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:📺 Les brumes — S1 premiere
+DESCRIPTION:series premiere · Netflix · Scripted\n<p>Anna\, a mute young woman and the sole survivor\, is urgently extracted to a windswept Atlantic island. There lives Victor Coste\, a police officer who has exiled himself to the other side of the world. Cut off from everything\, he accepts one last mission: to get Anna to talk\, id\n\nhttps://www.tvmaze.com/shows/90015
+CATEGORIES:TV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tvmaze-78642-s1@release-cal.local
-DTSTAMP:20261222T101837Z
+DTSTAMP:20261223T101836Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:📺 Vought Rising — S1 premiere
@@ -1310,7 +1340,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-65679-s6@release-cal.local
-DTSTAMP:20261222T101840Z
+DTSTAMP:20261223T101838Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:📺 Machos Alfa — S6 premiere
@@ -1320,7 +1350,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-75605-s2@release-cal.local
-DTSTAMP:20261222T101853Z
+DTSTAMP:20261223T101851Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:📺 The Studio — S2 premiere
@@ -1330,7 +1360,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-86172-s2@release-cal.local
-DTSTAMP:20261222T101900Z
+DTSTAMP:20261223T101859Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:📺 The Mighty Nein — S2 premiere
@@ -1340,7 +1370,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-87751-s1@release-cal.local
-DTSTAMP:20261222T101901Z
+DTSTAMP:20261223T101900Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:📺 Kennedy — S1 premiere
@@ -1350,7 +1380,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-41524-s5@release-cal.local
-DTSTAMP:20261222T101908Z
+DTSTAMP:20261223T101907Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:📺 The Morning Show — S5 premiere
@@ -1360,7 +1390,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-84650-s1@release-cal.local
-DTSTAMP:20261222T101926Z
+DTSTAMP:20261223T101925Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:📺 Wild Things — S1 premiere
@@ -1370,7 +1400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-77635-s1@release-cal.local
-DTSTAMP:20261222T101930Z
+DTSTAMP:20261223T101929Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:📺 Motel Transylvania — S1 premiere
@@ -1380,7 +1410,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-79932-s2@release-cal.local
-DTSTAMP:20261222T101939Z
+DTSTAMP:20261223T101938Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:📺 Off Campus — S2 premiere
@@ -1390,7 +1420,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-83073-s2@release-cal.local
-DTSTAMP:20261222T102004Z
+DTSTAMP:20261223T102003Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:📺 Avatar: Seven Havens — S2 premiere
@@ -1400,7 +1430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tvmaze-86508-s1@release-cal.local
-DTSTAMP:20261222T102006Z
+DTSTAMP:20261223T102005Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:📺 Joseph of Egypt — S1 premiere
